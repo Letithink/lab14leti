@@ -11,7 +11,7 @@ class SecondActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContent {
             Text(
-                text = "¡Hola! Esta es la segunda vista.",
+                text = "¡Hola , hoy hay parrilla!.",
                 style = MaterialTheme.typography.headlineMedium
             )
         }
